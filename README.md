@@ -100,11 +100,6 @@ Standard Kali repositories enabled
 
 All tools used by this launcher are available directly through Kali’s package manager.
 
-Installation
-git clone https://github.com/yourusername/kali-master-pentest-launcher.git
-cd kali-master-pentest-launcher
-chmod +x kali_master_launcher.py
-sudo ./kali_master_launcher.py
 
 Usage
 
